@@ -1,0 +1,7 @@
+numpy
+scipy
+scikit-learn==1.6.1
+gensim==4.4.0
+datasets
+sentence-transformers==5.7.0
+torch==2.14.1
