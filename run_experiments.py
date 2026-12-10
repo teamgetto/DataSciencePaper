@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""Re-run of all experiments for the semantic-similarity manuscript.
-
-Usage:  python run_experiments.py --out results --batch 64 --repeats 5 --boot 1000
-        python run_experiments.py --out results_gpu --device cuda      # GPU timings
-Outputs: <out>/results.json and <out>/tables.md
-"""
 import argparse, json, os, platform
 from utils import (STSB_BIN_THRESHOLD, load_data, make_tfidf, make_static, make_st, best_threshold, sts_metrics,
                    mrpc_metrics, majority_baseline, boot_indices, ci, paired_p, throughput)
