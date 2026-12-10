@@ -1,4 +1,3 @@
-"""Two-stage TF-IDF -> SBERT cascade: band selection on the validation split and evaluation on the test split."""
 import numpy as np
 from scipy.stats import spearmanr
 from sklearn.metrics import f1_score, roc_auc_score, accuracy_score
