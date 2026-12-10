@@ -1,5 +1,3 @@
-"""Shared helpers: data loading, scorers (cosine similarity of sentence pairs), metrics,
-bootstrap confidence intervals and timing.  Used by run_experiments.py and cascade.py."""
 import re, time
 import numpy as np
 from scipy.stats import pearsonr, spearmanr
